@@ -1,0 +1,21 @@
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\bin\Debug\SuperheroDatabase.exe.config
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\bin\Debug\SuperheroDatabase.exe
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\bin\Debug\SuperheroDatabase.pdb
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.csproj.AssemblyReference.cache
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.MainForm.resources
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.Properties.Resources.resources
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.csproj.GenerateResource.cache
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.csproj.CoreCompileInputs.cache
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.exe
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.pdb
+C:\Users\mohau\Desktop\Year 2 Modules\PRG272\Class Projects\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.exe.config
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\bin\Debug\SuperheroDatabase.exe.config
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\bin\Debug\SuperheroDatabase.exe
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\bin\Debug\SuperheroDatabase.pdb
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.csproj.AssemblyReference.cache
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.MainForm.resources
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.Properties.Resources.resources
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.csproj.GenerateResource.cache
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.csproj.CoreCompileInputs.cache
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.exe
+C:\Users\kaelo\Downloads\SuperheroDatabase2\SuperheroDatabase\SuperheroDatabase\obj\Debug\SuperheroDatabase.pdb
